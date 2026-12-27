@@ -1,15 +1,16 @@
 {
   "manifest_version": 3,
   "name": "Auto Highlighter & Notes",
-  "version": "3.0",
-  "description": "Select text to highlight automatically. Click to annotate.",
+  "version": "4.0",
+  "description": "Highlight and annotate text on the sites you choose.",
+  "minimum_chrome_version": "102",
   "permissions": ["activeTab", "scripting", "storage"],
-  "content_scripts": [
-    {
-      "matches": ["<all_urls>"],
-      "css": ["styles.css"],
-      "js": ["content.js"]
-    }
-  ]
+  "optional_host_permissions": ["*://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "NoteFlux",
+    "default_popup": "popup.html"
+  }
 }
-

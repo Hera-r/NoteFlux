@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>NoteFlux</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>NoteFlux</h1>
+  <form id="add-form">
+    <input id="site-input" type="text" placeholder="exemple.com" aria-label="Site à ajouter" autocomplete="off" spellcheck="false">
+    <button type="submit">Ajouter</button>
+  </form>
+  <p id="message" role="status"></p>
+  <h2>Sites actifs</h2>
+  <ul id="site-list"></ul>
+  <p id="empty">Aucun site ajouté.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-.my-highlight {
+.noteflux-highlight {
   background-color: rgba(255, 241, 118, 0.5); 
   color: inherit;
   cursor: pointer;
@@ -7,31 +7,31 @@
   transition: background-color 0.2s;
 }
 
-.my-highlight:hover {
+.noteflux-highlight:hover {
   background-color: rgba(255, 241, 118, 0.8);
 }
 
-#note-popup-container {
+#noteflux-popup {
   position: absolute;
   background-color: #ffffff;
   border: 1px solid #e0e0e0;
   border-radius: 8px;
   padding: 10px;
-  z-index: 99999;
+  z-index: 2147483647;
   box-shadow: 0 4px 15px rgba(0,0,0,0.15);
   display: none;
   width: 250px;
   font-family: sans-serif;
 }
 
-.popup-header {
+#noteflux-popup .noteflux-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 8px;
 }
 
-.popup-title {
+#noteflux-popup .noteflux-title {
   font-size: 11px;
   text-transform: uppercase;
   color: #999;
@@ -43,7 +43,7 @@
   text-overflow: ellipsis;
 }
 
-.delete-btn {
+#noteflux-popup .noteflux-delete {
   background: none;
   border: none;
   cursor: pointer;
@@ -53,11 +53,11 @@
   transition: background 0.2s;
 }
 
-.delete-btn:hover {
+#noteflux-popup .noteflux-delete:hover {
   background-color: #ffebee;
 }
 
-#note-textarea {
+#noteflux-popup .noteflux-note {
   width: 100%;
   height: 80px;
   border: 1px solid #eee;
@@ -70,6 +70,6 @@
   font-family: inherit;
 }
 
-#note-textarea:focus {
+#noteflux-popup .noteflux-note:focus {
   border-color: #fdd835;
 }
